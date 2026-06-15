@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\chart.js",
+      "PackagePath": "staticwebassets\\chart.js"
+    },
+    {
+      "Id": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\style.css",
+      "PackagePath": "staticwebassets\\style.css"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.RauchmelderServer.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.RauchmelderServer.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.build.RauchmelderServer.props",
+      "PackagePath": "build\\RauchmelderServer.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildMultiTargeting.RauchmelderServer.props",
+      "PackagePath": "buildMultiTargeting\\RauchmelderServer.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildTransitive.RauchmelderServer.props",
+      "PackagePath": "buildTransitive\\RauchmelderServer.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
