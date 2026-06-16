@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "Rauchmelder"
+		},
+		{
+			"path": "RauchmelderServer"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "RauchmelderServer"
+	}
+}

@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "Hash": "MSngr9MEI+55KAHAfy2PtkGAwfKDvncXKlpKR9UJonQ=",
+  "Source": "RauchmelderServer",
+  "BasePath": "_content/RauchmelderServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "RauchmelderServer\\wwwroot",
+      "Source": "RauchmelderServer",
+      "ContentRoot": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\",
+      "BasePath": "_content/RauchmelderServer",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\chart.js",
+      "SourceId": "RauchmelderServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\",
+      "BasePath": "_content/RauchmelderServer",
+      "RelativePath": "chart#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "das71ax69g",
+      "Integrity": "9SOZg1WI6tp7wqn3ICmNXxL+pjwB1qWcNL7sicyqZw8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\chart.js"
+    },
+    {
+      "Identity": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\index.html",
+      "SourceId": "RauchmelderServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\",
+      "BasePath": "_content/RauchmelderServer",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "132bftap52",
+      "Integrity": "TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\style.css",
+      "SourceId": "RauchmelderServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\",
+      "BasePath": "_content/RauchmelderServer",
+      "RelativePath": "style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gwn0nah239",
+      "Integrity": "AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "chart.das71ax69g.js",
+      "AssetFile": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\chart.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "208536"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9SOZg1WI6tp7wqn3ICmNXxL+pjwB1qWcNL7sicyqZw8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 18:30:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "das71ax69g"
+        },
+        {
+          "Name": "label",
+          "Value": "chart.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9SOZg1WI6tp7wqn3ICmNXxL+pjwB1qWcNL7sicyqZw8="
+        }
+      ]
+    },
+    {
+      "Route": "chart.js",
+      "AssetFile": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\chart.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "208536"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9SOZg1WI6tp7wqn3ICmNXxL+pjwB1qWcNL7sicyqZw8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 18:30:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9SOZg1WI6tp7wqn3ICmNXxL+pjwB1qWcNL7sicyqZw8="
+        }
+      ]
+    },
+    {
+      "Route": "index.132bftap52.html",
+      "AssetFile": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10025"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 12 Jun 2026 06:12:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "132bftap52"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10025"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 12 Jun 2026 06:12:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4684"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 19:28:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM="
+        }
+      ]
+    },
+    {
+      "Route": "style.gwn0nah239.css",
+      "AssetFile": "C:\\Users\\schin\\OneDrive - HTL Krems\\PRE\\Projekt2\\PRE-PROJEKT2\\Code\\RauchmelderServer\\wwwroot\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4684"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 19:28:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gwn0nah239"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM="
+        }
+      ]
+    }
+  ]
+}

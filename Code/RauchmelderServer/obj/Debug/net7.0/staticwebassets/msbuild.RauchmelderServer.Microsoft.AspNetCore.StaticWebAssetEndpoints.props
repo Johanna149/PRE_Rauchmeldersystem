@@ -1,0 +1,40 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/RauchmelderServer/chart.das71ax69g.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\chart.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"das71ax69g"},{"Name":"integrity","Value":"sha256-9SOZg1WI6tp7wqn3ICmNXxL\u002BpjwB1qWcNL7sicyqZw8="},{"Name":"label","Value":"_content/RauchmelderServer/chart.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"208536"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u00229SOZg1WI6tp7wqn3ICmNXxL\u002BpjwB1qWcNL7sicyqZw8=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 18:30:58 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/RauchmelderServer/chart.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\chart.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-9SOZg1WI6tp7wqn3ICmNXxL\u002BpjwB1qWcNL7sicyqZw8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"208536"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u00229SOZg1WI6tp7wqn3ICmNXxL\u002BpjwB1qWcNL7sicyqZw8=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 18:30:58 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/RauchmelderServer/index.132bftap52.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"132bftap52"},{"Name":"integrity","Value":"sha256-TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0="},{"Name":"label","Value":"_content/RauchmelderServer/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"10025"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0=\u0022"},{"Name":"Last-Modified","Value":"Fri, 12 Jun 2026 06:12:59 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/RauchmelderServer/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"10025"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022TcKUEmn1CoAbvIepfqZy2QZB07sSv2vQOB2OUspf/Y0=\u0022"},{"Name":"Last-Modified","Value":"Fri, 12 Jun 2026 06:12:59 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/RauchmelderServer/style.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\style.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4684"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 19:28:21 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/RauchmelderServer/style.gwn0nah239.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\style.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"gwn0nah239"},{"Name":"integrity","Value":"sha256-AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM="},{"Name":"label","Value":"_content/RauchmelderServer/style.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4684"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022AOhr7jJfcchzMP0vSals3YiHtOndpHT682N63qfG6KM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 19:28:21 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>
